@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Артём Игнаткович - Резюме</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Theme and Language Toggle -->
+    <div class="toggle-container">
+        <button id="theme-toggle" class="toggle-btn">
+            <i class="fas fa-moon"></i>
+            <span class="lang-ru" id="darkTheme">Светлая тема</span>
+            <span class="lang-en">Dark theme</span>
+        </button>
+        <button id="language-toggle" class="toggle-btn">
+            <i class="fas fa-globe"></i>
+            <span class="lang-ru">RU</span>
+            <span class="lang-en">EN</span>
+        </button>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-img">
+                    <img src="profile.jpg" alt="Артём Игнаткович" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                </div>
+                <h1 class="name lang-ru">Артём Игнаткович</h1>
+                <h1 class="name lang-en">Artsiom Ihnatkovich</h1>
+                <p class="title lang-ru">Студент факультета информационных технологий</p>
+                <p class="title lang-en">Information Technology Student</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#about" class="lang-ru">О себе</a><a href="#about" class="lang-en">About</a></li>
+                <li><a href="#contact" class="lang-ru">Контакты</a><a href="#contact" class="lang-en">Contacts</a></li>
+                <li><a href="#skills" class="lang-ru">Навыки</a><a href="#skills" class="lang-en">Skills</a></li>
+                <li><a href="#experience" class="lang-ru">Опыт</a><a href="#experience" class="lang-en">Experience</a></li>
+                <li><a href="#education" class="lang-ru">Образование</a><a href="#education" class="lang-en">Education</a></li>
+                <li><a href="#achievements" class="lang-ru">Достижения</a><a href="#achievements" class="lang-en">Achievements</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- About Section -->
+            <section id="about" class="section">
+                <h2 class="section-title lang-ru">О себе</h2>
+                <h2 class="section-title lang-en">About Me</h2>
+                <div class="about-content">
+                    <p class="about-text lang-ru">
+                        Студент факультета информационных технологий Полоцкого государственного университета. 
+                        Ответственный и организованный. Изучаю программную инженерию и радиоэлектронную борьбу. 
+                        Имею опыт работы с различными технологиями: C++, Assembler, HTML, CSS. Увлекаюсь видеомонтажем 
+                        и фоторедактированием. С нетерпением жду своего первого опыта работы в IT-сфере.
+                    </p>
+                    <p class="about-text lang-en">
+                        Information Technology student at Polotsk State University. 
+                        Responsible and organized. Studying software engineering and electronic warfare. 
+                        Have experience with various technologies: C++, Assembler, HTML, CSS. Passionate about 
+                        video editing and photo editing. Looking forward to my first work experience in the IT field.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section">
+                <h2 class="section-title lang-ru">Контакты</h2>
+                <h2 class="section-title lang-en">Contacts</h2>
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">a.s.ignatkovich@gmail.com</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">+375 33 625-00-22</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text lang-ru">Республика Беларусь<br>г.Новополоцк</div>
+                        <div class="contact-text lang-en">Republic of Belarus<br>Novopolotsk</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="contact-text lang-ru">Полоцкий государственный университет</div>
+                        <div class="contact-text lang-en">Polotsk State University</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section">
+                <h2 class="section-title lang-ru">Навыки</h2>
+                <h2 class="section-title lang-en">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-code skill-icon"></i>
+                            <span class="lang-ru">C++</span>
+                            <span class="lang-en">C++</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 60%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-microchip skill-icon"></i>
+                            <span class="lang-ru">Assembler (базовые знания)</span>
+                            <span class="lang-en">Assembler (basic knowledge)</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 20%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fab fa-html5 skill-icon"></i>
+                            <span class="lang-ru">HTML / CSS</span>
+                            <span class="lang-en">HTML / CSS</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 50%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-file-word skill-icon"></i>
+                            <span class="lang-ru">MS Office</span>
+                            <span class="lang-en">MS Office</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-video skill-icon"></i>
+                            <span class="lang-ru">Видеомонтаж</span>
+                            <span class="lang-en">Video editing</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-camera skill-icon"></i>
+                            <span class="lang-ru">Фоторедактирование</span>
+                            <span class="lang-en">Photo editing</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-database skill-icon"></i>
+                            <span class="lang-ru">Базы данных</span>
+                            <span class="lang-en">Databases</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 55%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-users skill-icon"></i>
+                            <span class="lang-ru">Работа в команде</span>
+                            <span class="lang-en">Teamwork</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <i class="fas fa-language skill-icon"></i>
+                            <span class="lang-ru">Английский язык (A2)</span>
+                            <span class="lang-en">English (A2)</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 40%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Achievements Section -->
+            <section id="achievements" class="section">
+                <h2 class="section-title lang-ru">Достижения</h2>
+                <h2 class="section-title lang-en">Achievements</h2>
+                <div class="achievement-grid">
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="achievement-title lang-ru">Похвальный лист</div>
+                        <div class="achievement-title lang-en">Certificate of Merit</div>
+                        <div class="achievement-description lang-ru">
+                            Награжден похвальным листом за выдающиеся успехи в учебе по итогам 11 класса, 
+                            ГУО «Кащинская средняя школа Чашникского района имени М.А.Сурина», 2024.
+                        </div>
+                        <div class="achievement-description lang-en">
+                            Awarded a certificate of merit for outstanding academic achievements in the 11th grade, 
+                            State Educational Institution "Kashchinskaya Secondary School of the Chashnik District named after M.A. Surin", 2024.
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="achievement-title lang-ru">3-е место на районной олимпиаде</div>
+                        <div class="achievement-title lang-en">3rd Place at District Olympiad</div>
+                        <div class="achievement-description lang-ru">
+                            Занял 3-е место на районной олимпиаде по обществознанию, продемонстрировав глубокое понимание социальных и правовых дисциплин, 2024.
+                        </div>
+                        <div class="achievement-description lang-en">
+                            Secured 3rd place at the district Olympiad in Social Studies, demonstrating a deep understanding of social and legal disciplines, 2024.
+                        </div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="achievement-title lang-ru">Участник областной олимпиады</div>
+                        <div class="achievement-title lang-en">Participant of Regional Olympiad</div>
+                        <div class="achievement-description lang-ru">
+                            Участник областной олимпиады по финансовой грамотности (2023, 2024).
+                        </div>
+                        <div class="achievement-description lang-en">
+                            Participant in the regional Olympiad in Financial Literacy, developing skills in analysis and financial decision-making, 2024.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section id="experience" class="section">
+                <h2 class="section-title lang-ru">Опыт работы</h2>
+                <h2 class="section-title lang-en">Work Experience</h2>
+                <div class="experience-timeline">
+                    <div class="experience-item">
+                        <div class="experience-date lang-ru">В поиске</div>
+                        <div class="experience-date lang-en">Looking for</div>
+                        <div class="experience-title lang-ru">Первый опыт работы</div>
+                        <div class="experience-title lang-en">First work experience</div>
+                        <div class="experience-company lang-ru">Готов к новым вызовам</div>
+                        <div class="experience-company lang-en">Ready for new challenges</div>
+                        <div class="experience-description lang-ru">
+                            Активно ищу возможности для получения первого опыта работы в IT-сфере. 
+                            Готов применить полученные знания в области программирования и информационных технологий. 
+                            Стремлюсь к профессиональному росту и развитию.
+                        </div>
+                        <div class="experience-description lang-en">
+                            Actively looking for opportunities to gain first work experience in the IT field. 
+                            Ready to apply acquired knowledge in programming and information technology. 
+                            Striving for professional growth and development.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="section">
+                <h2 class="section-title lang-ru">Образование</h2>
+                <h2 class="section-title lang-en">Education</h2>
+                <div class="education-grid">
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-degree lang-ru">1 - 9 классы</div>
+                        <div class="education-degree lang-en">1 - 9 class</div>
+                        <div class="education-school lang-ru">ГУО "Краснолукская базовая школа Чашникского района"</div>
+                        <div class="education-school lang-en">State Educational Institution Krasnolukskaya Basic School of the Chashnik district</div>
+                        <div class="education-year lang-ru">2014 - 2022 (окончил)</div>
+                        <div class="education-year lang-en">2014 - 2022 (graduated)</div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-degree lang-ru">10 - 11 классы</div>
+                        <div class="education-degree lang-en">10 - 11 class</div>
+                        <div class="education-school lang-ru">ГУО "Кащинская средняя школа Чашникского района имени М.А.Сурина"</div>
+                        <div class="education-school lang-en">State Educational Institution "Kashchinskaya Secondary School of the Chashnik District named after M.A. Surin"</div>
+                        <div class="education-year lang-ru">2022 - 2024 (окончил)</div>
+                        <div class="education-year lang-en">2022 - 2024 (graduated)</div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-degree lang-ru">Программная инженерия</div>
+                        <div class="education-degree lang-en">Software Engineering</div>
+                        <div class="education-school lang-ru">Полоцкий государственный университет</div>
+                        <div class="education-school lang-en">Polotsk State University</div>
+                        <div class="education-year lang-ru">2024 - 2028 (обучение)</div>
+                        <div class="education-year lang-en">2024 - 2028 (studying)</div>
+                    </div>
+                    <div class="education-item">
+                        <div class="education-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="education-degree lang-ru">Военная кафедра (РЭБ)</div>
+                        <div class="education-degree lang-en">Military Department (EW)</div>
+                        <div class="education-school lang-ru">Полоцкий государственный университет</div>
+                        <div class="education-school lang-en">Polotsk State University</div>
+                        <div class="education-year lang-ru">2025 - 2027 (обучение)</div>
+                        <div class="education-year lang-en">2025 - 2027 (studying)</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Download Section -->
+    <section class="download-section">
+        <div class="container">
+            <a href="resume_ru.pdf" id="resume-download" class="download-btn">
+                <i class="fas fa-download"></i>
+                <span class="lang-ru">Скачать резюме</span>
+                <span class="lang-en">Download CV</span>
+            </a>
+            <div class="social-links">
+                <a href="https://github.com/temka-life" target="_blank" class="social-link"> 
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/%D0%B0%D1%80%D1%82%D1%91%D0%BC-%D0%B8%D0%B3%D0%BD%D0%B0%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%87-b1009a339/" target="_blank" class="social-link">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://vk.com/id870261318" target="_blank" class="social-link">
+                    <i class="fab fa-vk"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
